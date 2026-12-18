@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto de aprendizaje de idiomas con actividades interactivas.">
+    <title>Aprendizaje de idiomas</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="principal.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>Aprendizaje de idiomas</h1>
+    <h2>Aprende vocabulario, practica y mejora cada día</h2>
+    <nav>
+        <a href="index.html">Página principal</a>
+        <a href="inicio.html">Inicio</a>
+        <a href="apuntes.html">Apuntes</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Sobre el proyecto</h2>
+        <p>Esta web forma parte de un proyecto de TIC 2 de 2.º de Bachillerato. Reúne consejos, recursos y pequeñas actividades para practicar idiomas de una forma sencilla.</p>
+        <p>Las actividades de JavaScript están integradas en el aprendizaje: permiten obtener frases, calcular el coste de materiales, repasar vocabulario y comprobar conocimientos.</p>
+    </section>
+
+    <section>
+        <h2>Idiomas disponibles</h2>
+        <ul>
+            <li>Inglés</li><li>Francés</li><li>Alemán</li><li>Italiano</li><li>Japonés</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Recursos para aprender</h2>
+        <h3>Vídeo educativo: saludos en inglés para principiantes</h3>
+        <p>Escucha expresiones habituales y practica cómo saludar y mantener conversaciones sencillas.</p>
+        <div class="video-contenedor">
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/btyfu4eNZMM"
+                title="Saludos en inglés para principiantes"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+        <p>Si el reproductor no se muestra, <a href="https://www.youtube.com/watch?v=btyfu4eNZMM" target="_blank" rel="noopener noreferrer">abre el vídeo en YouTube</a>.</p>
+        <p>También puedes practicar con la serie de vídeos <a href="https://learnenglish.britishcouncil.org/free-resources/general/video-series/starting-out" target="_blank" rel="noopener noreferrer">Starting Out del British Council</a>.</p>
+    </section>
+
+    <section id="practica1">
+        <h2>Práctica 1. Bienvenida con JavaScript externo</h2>
+        <p>El botón muestra un aviso de bienvenida. El código está separado en <strong>principal.js</strong>.</p>
+        <button type="button" onclick="mostrarBienvenida()">Mostrar bienvenida</button>
+    </section>
+
+    <section id="practica2">
+        <h2>Práctica 2. Ficha de frase del día</h2>
+        <p>Abre una ficha en otra ventana con <code>document.write()</code>. La alerta utiliza <code>\n</code> para separar las líneas.</p>
+        <button type="button" onclick="abrirFichaFrase()">Abrir ficha de frase</button>
+    </section>
+
+    <section id="practica3">
+        <h2>Práctica 3. Datos de una sesión de estudio</h2>
+        <p>Las variables guardan el idioma, los minutos de estudio y si la sesión se ha completado.</p>
+        <button type="button" onclick="mostrarDatosSesion()">Ver datos de ejemplo</button>
+        <p id="resultadoVariables" class="resultado" aria-live="polite">Aquí aparecerán los datos de la sesión.</p>
+    </section>
+
+    <section id="practica4">
+        <h2>Práctica 4. Calculadora de material de estudio</h2>
+        <p>Calcula el coste total de las tarjetas de vocabulario. Se combinan operaciones matemáticas y concatenación de texto.</p>
+        <label for="precioTarjetas">Precio de cada paquete (€)</label>
+        <input type="number" id="precioTarjetas" min="0" step="0.01" value="3.5">
+        <label for="cantidadTarjetas">Número de paquetes</label>
+        <input type="number" id="cantidadTarjetas" min="1" step="1" value="2">
+        <button type="button" onclick="calcularMaterial()">Calcular coste</button>
+        <p id="resultadoCoste" class="resultado" aria-live="polite"></p>
+    </section>
+
+    <section>
+        <h2>Glosario básico</h2>
+        <dl>
+            <dt>Vocabulario</dt><dd>Conjunto de palabras y expresiones de un idioma.</dd>
+            <dt>Flashcard</dt><dd>Tarjeta de estudio para recordar una palabra o expresión.</dd>
+            <dt>Comprensión auditiva</dt><dd>Capacidad de entender lo que escuchamos.</dd>
+            <dt>Repetición espaciada</dt><dd>Repaso de contenidos en distintos momentos.</dd>
+        </dl>
+    </section>
+</main>
+
+<footer>
+    <p>Proyecto de TIC 2 · Aprendizaje de idiomas</p>
+    <a href="inicio.html">Inicio</a>
+    <a href="apuntes.html">Apuntes</a>
+</footer>
+</body>
+</html>
